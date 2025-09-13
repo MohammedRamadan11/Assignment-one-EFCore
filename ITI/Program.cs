@@ -1,6 +1,6 @@
-﻿using EFCoreDemo.Models;
+﻿using ITI.Models;
 
-namespace EFCoreDemo
+namespace ITI
 {
     internal class Program
     {
@@ -222,3 +222,4 @@ namespace EFCoreDemo
         }
     }
 }
+
